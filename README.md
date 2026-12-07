@@ -1,4 +1,4 @@
-# Prédiction de la Consommation Énergétique et des Émissions de CO₂ des Bâtiments Non Résidentiels – Seattle
+# Prédiction de la Consommation Énergétique et des Émissions de CO₂ des Bâtiments Non Résidentiels, Seattle
 
 ## Contexte
 
@@ -38,7 +38,7 @@ Les relevés manuels étant coûteux, ce projet vise à **prédire la consommati
 
 ##  Données
 
-* **Source** : City of Seattle – 2016 Building Energy Benchmarking
+* **Source** : City of Seattle, 2016 Building Energy Benchmarking
 * **Dimensions initiales** : 3376 lignes × 46 colonnes
 * **Filtrage** : seulement les bâtiments **non résidentiels** (≈ 1546 lignes)
 * **Dataset final** : 1083 bâtiments après nettoyage et suppression des colonnes redondantes
@@ -55,7 +55,7 @@ Les relevés manuels étant coûteux, ce projet vise à **prédire la consommati
 
   * Corrélation **très forte** entre consommation et émissions (r ≈ 0.89).
   * Les hôpitaux et laboratoires sont les plus énergivores.
-  * L’année de construction influence la consommation (pics années 1990–2000).
+  * L’année de construction influence la consommation (pics années 1990-2000).
   * Surface totale (GFA) = facteur structurant majeur.
 
 ---
